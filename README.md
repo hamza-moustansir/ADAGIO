@@ -188,5 +188,5 @@ Cette dynamique "descend" le gradient de l'énergie pour trouver des images avec
 
 ## Auteur
 
-Projet ADAGIO - Modèle EBM pour génération d'images MNIST
+HAMZA MOUSTANSIR & YASSINE CHBANI
 
